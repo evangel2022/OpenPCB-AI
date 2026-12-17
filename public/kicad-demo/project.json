@@ -1,0 +1,13 @@
+{
+  "entry": "OpenPCB-Demo.kicad_pcb",
+  "files": [
+    {
+      "path": "OpenPCB-Demo.kicad_pcb",
+      "url": "./OpenPCB-Demo.kicad_pcb"
+    },
+    {
+      "path": "OpenPCB-Demo.kicad_sch",
+      "url": "./OpenPCB-Demo.kicad_sch"
+    }
+  ]
+}

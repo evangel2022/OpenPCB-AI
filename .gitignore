@@ -1,0 +1,45 @@
+# Dependencies / build output
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/schemas/
+*.tsbuildinfo
+
+# Local evidence, test data, research material and work dirs (never committed)
+artifacts/
+.work/
+*.log
+
+# Local tools / caches
+__pycache__/
+*.pyc
+.venv/
+.tools/
+
+# Environment / secrets (never commit)
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Internal / historical engineering documents — kept locally for audit only, never published.
+# Public documentation is listed in docs/PUBLICATION_EXCLUSION_AUDIT.md and packaged by allowlist.
+docs/P1_001_*.md
+docs/P1_002_*.md
+docs/P1_003_*.md
+docs/P1_004_KNOWN_LIMITATIONS.md
+docs/MVP_*.md
+docs/ACCEPTANCE_REPORT*.md
+docs/ASSETS_LICENSES.md
+docs/RELEASE_MANIFEST.sha256
+
+docs/EDA_WORKFLOW_CAPABILITIES.md
+docs/UI_ARCHITECTURE.md
+docs/SECURITY_LOCAL_PROJECTS.md
+docs/RISKS.md

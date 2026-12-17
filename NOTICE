@@ -1,0 +1,33 @@
+OpenPCB AI
+Copyright (c) 2026 Lei Meng
+
+OpenPCB AI — authored by Lei Meng <evangel2022@163.com>.
+
+This product includes software developed for the OpenPCB AI project, licensed under
+the Apache License, Version 2.0 (see LICENSE).
+
+The project Owner has supplied the author / copyright-holder identity for this
+release — Lei Meng <evangel2022@163.com>, Copyright (c) 2026 Lei Meng — and has
+authorized the Apache License, Version 2.0 for OpenPCB AI-owned source code and
+documentation with lawful provenance. No separate company, organisation or other
+legal entity is asserted by this NOTICE; "OpenPCB AI" is the project name.
+
+Third-party components are NOT relicensed under Apache-2.0 and remain under their
+own licenses (see THIRD_PARTY_NOTICES.md, the licenses/ directory, SBOM/, and
+docs/LICENSING.md), including:
+  - KiCad WebView 2.0.5, Copyright (c) 2026 wayri, licensed under MPL-2.0
+    (unmodified; source: https://github.com/wayri/kicad-webview/tree/v2.0.5);
+  - npm runtime packages (react, react-dom, scheduler, three, zustand,
+    lucide-react, @tauri-apps/api) and Rust crates (Tauri, serde, serde_json and
+    transitive dependencies), under their respective licenses;
+  - the self-authored OpenPCB Demo board and examples are project-owned
+    (Apache-2.0), not third-party assets.
+
+Not included in release candidates: KiCad official demo projects and derivatives
+(GPL-3.0, local test data only), KERO and 3-phase-inverter research data,
+third-party 3D models (WRL/STEP/GLB), local verification tools, and local audit
+evidence. See DISTRIBUTION_POLICY.md, docs/LICENSING.md and
+RESOURCE_DISTRIBUTION_AUDIT.md.
+
+The earlier P1-004 wording that left the copyright-holder legal name pending Owner
+confirmation is superseded for this P1-005 release candidate by the identity above.

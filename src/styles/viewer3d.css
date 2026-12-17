@@ -1,0 +1,14 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/* ============================================================================
+ * 3D Viewer
+ * ========================================================================== */
+[data-testid='viewer3d-canvas'] canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  outline: none;
+  cursor: grab;
+}
+[data-testid='viewer3d-canvas'] canvas:active {
+  cursor: grabbing;
+}

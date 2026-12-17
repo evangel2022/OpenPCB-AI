@@ -1,0 +1,48 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/* ============================================================================
+ * PCB + Schematic canvas host & docks
+ * ========================================================================== */
+
+.pcb-dock {
+  min-height: 0;
+}
+.pcb-dock .tabs {
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-2);
+}
+.pcb-dock .tab {
+  height: 24px;
+  padding: 0 7px;
+  font-size: var(--fs-sm);
+  border-radius: 4px;
+}
+
+canvas:focus-visible {
+  outline: none;
+}
+
+/* layer swatch rows */
+.layer-row-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* MiniMap */
+[data-testid='pcb-minimap'] {
+  max-height: 170px;
+}
+
+@media (max-width: 1500px) {
+  .pcb-dock {
+    width: 250px !important;
+    min-width: 250px !important;
+  }
+}
+@media (max-width: 1366px) {
+  .pcb-dock {
+    width: 224px !important;
+    min-width: 224px !important;
+  }
+}

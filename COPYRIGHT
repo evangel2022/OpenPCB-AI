@@ -1,0 +1,65 @@
+OpenPCB AI — Copyright and Ownership Notice
+===========================================
+
+Project: OpenPCB AI
+Release candidate: 0.3.0-rc.3 (P1-005, 2026-12-17)
+
+Author and copyright holder
+---------------------------
+Copyright (c) 2026 Lei Meng
+
+OpenPCB AI — authored by Lei Meng <evangel2022@163.com>.
+
+The project Owner has supplied the author / copyright-holder identity for this
+release: Lei Meng <evangel2022@163.com>, Copyright (c) 2026 Lei Meng. The Owner has
+authorized the Apache License, Version 2.0 for OpenPCB AI-owned source code,
+documentation and project-authored assets with lawful provenance. "OpenPCB AI" is
+the project name; no separate company, organisation, legal entity, address or other
+contributor is asserted or invented by this notice. The earlier P1-004 wording that
+left the copyright-holder legal name "pending Owner confirmation" is superseded for
+P1-005 by this notice (the frozen P1-004 copies under artifacts/p1_004/ are unchanged).
+
+Apache-2.0 scope
+----------------
+Unless a file or directory says otherwise, the following project-owned material is
+licensed under the Apache License, Version 2.0 (root LICENSE; SPDX-License-Identifier:
+Apache-2.0 in source headers):
+  - application source: src/**, src-tauri/src/**, src-tauri/build.rs;
+  - project scripts and tests: scripts/**, src/test/**;
+  - project-authored documentation and open-source policies (README.md, README.zh-CN.md,
+    docs/*, LICENSING, NOTICE, COPYRIGHT, CONTRIBUTING, SECURITY, SUPPORT,
+    CODE_OF_CONDUCT, CHANGELOG);
+  - self-authored demo assets: public/kicad-demo/** and examples/OpenPCB-Demo/**;
+  - self-generated icons/logo: src-tauri/icons/**, public/openpcb.svg;
+  - parametric 3D placeholder code: src/pages/viewer3d/models.ts;
+  - screenshot assets in assets/screenshots/** — real captures of the built-in
+    self-authored OpenPCB Demo only (project-owned, no third-party images/fonts/3D data);
+  - self-authored synthetic test generators/fixtures (project-owned; test-only).
+
+Not licensed under Apache-2.0 by this project
+---------------------------------------------
+  - KiCad WebView 2.0.5 (public/kicad-webview/**): Copyright (c) 2026 wayri,
+    MPL-2.0, unmodified; see its LICENSE, THIRD-PARTY-NOTICES.md and TRADEMARKS.md.
+  - npm and Rust dependencies, Tauri, and other third-party components: retain their
+    own licenses and notices (THIRD_PARTY_NOTICES.md, licenses/, SBOM/).
+  - System fonts (Segoe UI / Microsoft YaHei UI / Cascadia / Consolas / etc.) are
+    used at runtime but not redistributed.
+  - KiCad official demo projects and derived test fixtures (ecc83, complex_hierarchy,
+    kit-dev-coldfire-xilinx_5213, etc.): GPL-3.0, local test data only; NOT in any
+    release candidate or source distribution.
+  - KERO / 3-phase-inverter research data and third-party WRL/STEP/GLB models:
+    local-only research data, excluded from candidates; not redistributed.
+  - Local verification tools (gerbonara, pygerber, kiutils), audit evidence, heap
+    snapshots, screenshots of third-party test data, and build intermediates: not
+    included in release candidates.
+
+Contributors / provenance
+-------------------------
+No external contributors, outsourced development or copied third-party source
+snippets were identified in the P1-004 ownership audit. AI-assisted development was
+performed with DeepSeek Harness under the Owner's direction and formal authorization.
+See OWNERSHIP_AUDIT.md and RESOURCE_DISTRIBUTION_AUDIT.md (artifacts/p1_004/reports/).
+
+This notice is an engineering record, not legal advice. Public release still requires
+the Owner's explicit approval; the copyright-holder identity recorded here is the one
+supplied by the Owner for P1-005.

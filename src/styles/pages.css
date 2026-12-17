@@ -1,0 +1,108 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/* ============================================================================
+ * Page-specific styles: dashboard, layerstack, netclass, rules, library,
+ * eco, reports, manifest, history, drc
+ * ========================================================================== */
+
+/* ------------------------------ Dashboard ------------------------------- */
+.dash-grid {
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+}
+
+/* ------------------------------ Rules page ------------------------------ */
+.rules-layout {
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+}
+
+/* ------------------------------ ECO page -------------------------------- */
+.eco-stepper {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  padding: 10px 12px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  flex-wrap: wrap;
+  margin-top: 10px;
+  row-gap: 8px;
+}
+.eco-step {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-sm);
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+.eco-step .eco-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-dim);
+  flex: none;
+}
+.eco-step.done .eco-dot {
+  background: var(--success-soft);
+  border-color: rgba(63, 185, 80, 0.5);
+  color: var(--success);
+}
+.eco-step.active .eco-dot {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-bright);
+}
+.eco-step.active .eco-label {
+  color: var(--text);
+  font-weight: 600;
+}
+.eco-step.done .eco-label {
+  color: var(--text-muted);
+}
+.eco-line {
+  width: 22px;
+  height: 1px;
+  background: var(--border);
+  margin: 0 8px;
+  flex: none;
+}
+
+/* ------------------------------ Reports --------------------------------- */
+.readiness-legend {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.readiness-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 8px;
+}
+.readiness-item {
+  background: var(--bg-1);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius);
+  padding: 8px 10px;
+  min-width: 0;
+}
+
+/* ------------------------------ Library --------------------------------- */
+.library-layout {
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.25fr);
+}
+
+/* ------------------------------ DRC page -------------------------------- */
+@media (max-width: 1500px) {
+  .dash-grid,
+  .rules-layout,
+  .library-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

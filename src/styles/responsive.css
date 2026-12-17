@@ -1,0 +1,131 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/* ============================================================================
+ * Responsive: 1920×1080 (default), 1600×900, 1366×768
+ * Panels may collapse; the core canvas must never be squeezed to unusable.
+ * ========================================================================== */
+
+/* 1600 × 900 */
+@media (max-width: 1600px) {
+  :root {
+    --left-w: 244px;
+    --right-w: 280px;
+  }
+  .doc-inner {
+    padding: 12px 14px 22px;
+  }
+  .brand-name {
+    font-size: var(--fs-md);
+  }
+  .tb-btn .tb-label {
+    display: none;
+  }
+  .tb-btn.primary .tb-label,
+  .tb-btn.ai .tb-label {
+    display: inline;
+  }
+}
+
+/* 1366 × 768 */
+@media (max-width: 1400px) {
+  :root {
+    --left-w: 220px;
+    --right-w: 250px;
+    --topbar-h: 40px;
+    --wsbar-h: 34px;
+  }
+  .project-context .proj-meta {
+    display: none;
+  }
+  .wsbar-meta {
+    display: none;
+  }
+  .doc-tab {
+    max-width: 150px;
+  }
+  .stat-card .sv {
+    font-size: 16px;
+  }
+  .page-head h1 {
+    font-size: 16px;
+  }
+  .two-col {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .three-col {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .dash-grid,
+  .rules-layout,
+  .library-layout,
+  .ai-layout {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .doc-tab {
+    padding: 0 6px 0 8px;
+  }
+  .brand-name {
+    display: none;
+  }
+  .bottom-tab {
+    padding: 0 6px;
+  }
+  .tool-btn .kbd-hint {
+    display: none;
+  }
+  .inspector-scroll .prop-row {
+    grid-template-columns: 84px minmax(0, 1fr);
+  }
+  .doc-inner {
+    padding: 10px 10px 20px;
+  }
+  .page-head {
+    flex-wrap: wrap;
+  }
+  .page-head .ph-actions {
+    flex-wrap: wrap;
+  }
+}
+
+/* Short screens (768 high): keep the canvas usable */
+@media (max-height: 800px) {
+  .doc-inner {
+    padding-top: 8px;
+  }
+  .page-head {
+    margin-bottom: 8px;
+  }
+  .page-head h1 {
+    font-size: 15px;
+  }
+  .page-head .ph-sub {
+    font-size: var(--fs-sm);
+  }
+  .stat-card {
+    padding: 6px 8px;
+  }
+  .stat-card .sv {
+    font-size: 16px;
+  }
+  .ai-chat-card {
+    min-height: 380px !important;
+    max-height: calc(100vh - 160px) !important;
+  }
+  .panel-head {
+    height: 28px;
+  }
+  .doc-tabs {
+    height: 30px;
+    min-height: 30px;
+  }
+  .tool-strip {
+    height: 30px;
+    min-height: 30px;
+  }
+}
+
+/* When narrow AND the left/right panels are open, allow the user to collapse */
+@media (max-width: 1366px) {
+  .canvas-host {
+    min-width: 0;
+  }
+}

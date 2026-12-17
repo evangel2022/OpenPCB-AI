@@ -1,0 +1,225 @@
+{
+  "generatedAt": "2026-12-17T12:55:05.897Z",
+  "generatedAtLocal": "2026-12-17 20:55:05 +08:00",
+  "tool": "artifacts/p1_005/.work/tools/validate-sbom.mjs",
+  "version": "0.3.0-rc.3",
+  "status": "PASS",
+  "binary": {
+    "file": "artifacts/p1_005/compliance/SBOM/OpenPCB-AI-0.3.0-rc.3.cdx.json",
+    "kind": "binary",
+    "bytes": 1503020,
+    "sha256": "28361861981eb1285e67c378e17150cc3e03d3ede3fa7b0815f9d32fdb27e189",
+    "bomFormat": "CycloneDX",
+    "specVersion": "1.5",
+    "serialNumber": "urn:uuid:8986e36b-c00a-46dc-81df-12cffcddcff4",
+    "timestamp": "2026-12-17T12:01:07.193Z",
+    "status": "PASS",
+    "counts": {
+      "components": 669,
+      "byEcosystem": {
+        "npm": 275,
+        "cargo": 385,
+        "sdk": 4,
+        "selfAuthored": 5,
+        "selfAuthoredSource": 0
+      },
+      "scope": {
+        "required": 225,
+        "excluded": 444
+      },
+      "dependencyEntries": 670,
+      "componentsWithHashes": 665,
+      "componentsWithApacheLicense": 28
+    },
+    "countChecks": {
+      "total": {
+        "expected": 669,
+        "actual": 669
+      },
+      "npm": {
+        "expected": 275,
+        "actual": 275
+      },
+      "npmRuntime": {
+        "expected": 7,
+        "actual": 7
+      },
+      "npmDev": {
+        "expected": 268,
+        "actual": 268
+      },
+      "cargo": {
+        "expected": 385,
+        "actual": 385
+      },
+      "cargoRequired": {
+        "expected": 209,
+        "actual": 209
+      },
+      "cargoExcluded": {
+        "expected": 176,
+        "actual": 176
+      },
+      "sdk": {
+        "expected": 4,
+        "actual": 4
+      },
+      "selfAuthored": {
+        "expected": 5,
+        "actual": 5
+      },
+      "required": {
+        "expected": 225,
+        "actual": 225
+      },
+      "excluded": {
+        "expected": 444,
+        "actual": 444
+      }
+    },
+    "checks": {
+      "basicShape": {
+        "bomFormat": true,
+        "specVersion": true,
+        "serialNumber": true,
+        "version": true,
+        "metadataComponent": true,
+        "timestamp": true,
+        "tools": true
+      },
+      "uniqueBomRefs": true,
+      "uniquePurls": true,
+      "requiredFields": true,
+      "licenseExpressions": true,
+      "dependencies": true,
+      "inventorySetMatch": true,
+      "runtimeNpmSet": true,
+      "mplCrates": true,
+      "sdkAndEmbedded": true,
+      "demoHashes": true,
+      "hashFormats": true,
+      "noForbiddenOrLocalStrings": true,
+      "apachePosture": true,
+      "appDirectNpmEdges": true,
+      "cargoRootDirectEdges": true
+    },
+    "issues": [],
+    "warnings": []
+  },
+  "source": {
+    "file": "artifacts/p1_005/compliance/SBOM/OpenPCB-AI-0.3.0-rc.3-source.cdx.json",
+    "kind": "source",
+    "bytes": 1670548,
+    "sha256": "23191372de5efba10e843ec4b2d4d9c06d6b64064010decf2c4a10c3254fac14",
+    "bomFormat": "CycloneDX",
+    "specVersion": "1.5",
+    "serialNumber": "urn:uuid:14987506-db89-45f4-9018-6fbcee82afbd",
+    "timestamp": "2026-12-17T12:01:07.193Z",
+    "status": "PASS",
+    "counts": {
+      "components": 672,
+      "byEcosystem": {
+        "npm": 275,
+        "cargo": 385,
+        "sdk": 4,
+        "selfAuthored": 8,
+        "selfAuthoredSource": 3
+      },
+      "scope": {
+        "required": 228,
+        "excluded": 444
+      },
+      "dependencyEntries": 673,
+      "componentsWithHashes": 665,
+      "componentsWithApacheLicense": 31
+    },
+    "countChecks": {
+      "total": {
+        "expected": 672,
+        "actual": 672
+      },
+      "npm": {
+        "expected": 275,
+        "actual": 275
+      },
+      "npmRuntime": {
+        "expected": 7,
+        "actual": 7
+      },
+      "npmDev": {
+        "expected": 268,
+        "actual": 268
+      },
+      "cargo": {
+        "expected": 385,
+        "actual": 385
+      },
+      "cargoRequired": {
+        "expected": 209,
+        "actual": 209
+      },
+      "cargoExcluded": {
+        "expected": 176,
+        "actual": 176
+      },
+      "sdk": {
+        "expected": 4,
+        "actual": 4
+      },
+      "selfAuthored": {
+        "expected": 8,
+        "actual": 8
+      },
+      "required": {
+        "expected": 228,
+        "actual": 228
+      },
+      "excluded": {
+        "expected": 444,
+        "actual": 444
+      }
+    },
+    "checks": {
+      "basicShape": {
+        "bomFormat": true,
+        "specVersion": true,
+        "serialNumber": true,
+        "version": true,
+        "metadataComponent": true,
+        "timestamp": true,
+        "tools": true
+      },
+      "uniqueBomRefs": true,
+      "uniquePurls": true,
+      "requiredFields": true,
+      "licenseExpressions": true,
+      "dependencies": true,
+      "inventorySetMatch": true,
+      "runtimeNpmSet": true,
+      "mplCrates": true,
+      "sdkAndEmbedded": true,
+      "demoHashes": true,
+      "hashFormats": true,
+      "noForbiddenOrLocalStrings": true,
+      "apachePosture": true,
+      "appDirectNpmEdges": true,
+      "cargoRootDirectEdges": true
+    },
+    "issues": [],
+    "warnings": []
+  },
+  "sbom": {
+    "file": "artifacts/p1_005/compliance/SBOM/OpenPCB-AI-0.3.0-rc.3.cdx.json",
+    "bytes": 1503020,
+    "sha256": "28361861981eb1285e67c378e17150cc3e03d3ede3fa7b0815f9d32fdb27e189",
+    "timestamp": "2026-12-17T12:01:07.193Z"
+  },
+  "p1_005Update": "Carried forward from the P1-004 SBOMs; dependencies, licenses, counts and dependency graph are unchanged. Project-level metadata only: metadata.authors = Lei Meng <evangel2022@163.com>; added openpcb:copyrightHolder/openpcb:author; milestone/distributionDecision updated for P1-005. The Owner-authorized public author email evangel2022@163.com is allowed by the forbidden-string check; any other occurrence of the historical local username is still rejected.",
+  "validationScope": "Own structural/consistency validation: JSON shape, unique bom-refs/purls, required fields, SPDX token allowlist, dependency graph integrity, count and name@version set match against refreshed inventories, Windows-target scope match, SDK/demo hash match against actual files, forbidden/local string check (authorized author email whitelisted), Apache-2.0 own-component posture, MPL-2.0 crate count.",
+  "limitations": [
+    "Structural validation only: no official CycloneDX schema/JSON Schema validator (cyclonedx-cli / cyclonedx-web) was available offline and no packages were installed; a JSON-Schema validation in CI is recommended.",
+    "Licenses are taken from package/crate metadata and local license files; not a legal review and not legal advice.",
+    "No vulnerability (CVE/advisory) data is included: offline audit, npm audit / cargo audit / RustSec not run.",
+    "npm integrity SHA-512 values and Cargo.lock SHA-256 checksums are carried as component hashes; they were not re-fetched from upstream registries in this offline audit."
+  ]
+}

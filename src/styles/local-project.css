@@ -1,0 +1,559 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/* UI-005 — local KiCad project import: file menu, project tree, dashboard panel, Pro View shell */
+
+/* ---------------------------------- File menu -------------------------------- */
+.file-menu-wrap {
+  position: relative;
+  display: inline-flex;
+}
+.file-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  min-width: 300px;
+  max-width: 380px;
+}
+.file-menu-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 8px 3px;
+  font-size: var(--fs-xs);
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.file-menu-head span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.file-menu-empty {
+  padding: 4px 8px 6px;
+  font-size: var(--fs-sm);
+}
+.file-menu-recent {
+  gap: 6px;
+}
+.file-menu-recent-path {
+  margin-left: auto;
+  font-size: var(--fs-xs);
+  max-width: 130px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.local-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 26px;
+  padding: 0 8px;
+  margin-left: 6px;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  background: var(--bg-3);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  max-width: 240px;
+  overflow: hidden;
+}
+.local-chip:hover {
+  background: var(--bg-4);
+}
+
+/* ------------------------------- Explorer section ---------------------------- */
+.local-proj {
+  padding-bottom: 6px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--border);
+}
+.lp-section-title {
+  padding-right: 4px;
+}
+.lp-title-actions {
+  margin-left: auto;
+  display: inline-flex;
+  gap: 2px;
+}
+.lp-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 4px 6px 6px;
+  padding: 6px 7px;
+  border: 1px solid rgba(255, 107, 107, 0.35);
+  background: rgba(255, 107, 107, 0.08);
+  border-radius: 5px;
+  color: var(--text);
+  font-size: var(--fs-xs);
+}
+.lp-error > svg {
+  color: var(--error);
+  flex: none;
+  margin-top: 1px;
+}
+.lp-error-text {
+  flex: 1;
+  min-width: 0;
+  word-break: break-word;
+}
+.lp-error-hint {
+  margin-top: 3px;
+  color: var(--text-dim);
+}
+.lp-x {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  color: var(--text-dim);
+}
+.lp-x:hover {
+  background: var(--bg-4);
+  color: var(--text);
+}
+.lp-opening {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px 6px;
+  font-size: var(--fs-xs);
+  color: var(--text-dim);
+}
+.lp-tree {
+  padding: 0 0 2px;
+}
+.lp-root {
+  font-weight: 600;
+}
+.lp-root-path {
+  padding: 0 6px 4px 30px;
+  font-size: 10.5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.lp-node {
+  min-height: 24px;
+}
+.lp-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.lp-file {
+  margin-left: auto;
+  font-size: 10px;
+  max-width: 112px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.lp-badge {
+  margin-left: 5px;
+  flex: none;
+  transform: scale(0.92);
+  transform-origin: right center;
+}
+.lp-mini-btn {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 18px;
+  padding: 0 5px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 10px;
+  color: var(--text-dim);
+  flex: none;
+}
+.lp-mini-btn:hover {
+  color: var(--text);
+  border-color: var(--border-strong);
+  background: var(--bg-4);
+}
+.lp-count {
+  margin-left: auto;
+  font-size: 10px;
+  color: var(--text-dim);
+  flex: none;
+}
+.lp-resources {
+  margin: 2px 6px 4px 34px;
+  padding: 3px 0 3px 6px;
+  border-left: 1px solid var(--border);
+}
+.lp-res-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 20px;
+  font-size: 10.5px;
+  color: var(--text-dim);
+}
+.lp-res-row > svg {
+  flex: none;
+}
+.lp-res-ref {
+  color: var(--text);
+  flex: none;
+  min-width: 28px;
+}
+.lp-res-path {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--text-dim);
+}
+.lp-tag {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  height: 15px;
+  padding: 0 4px;
+  border-radius: 3px;
+  border: 1px solid var(--border);
+  font-size: 9.5px;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.lp-tag-ok {
+  color: #7fd6a0;
+  border-color: rgba(127, 214, 160, 0.35);
+  background: rgba(127, 214, 160, 0.08);
+}
+.lp-tag-warn {
+  color: #e8c06a;
+  border-color: rgba(232, 192, 106, 0.35);
+  background: rgba(232, 192, 106, 0.08);
+}
+.lp-tag-err {
+  color: #ff8d8d;
+  border-color: rgba(255, 141, 141, 0.35);
+  background: rgba(255, 141, 141, 0.08);
+}
+.lp-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  margin: 3px 8px 2px 26px;
+  font-size: 10.5px;
+  line-height: 1.45;
+  color: var(--text-dim);
+}
+.lp-note > svg {
+  flex: none;
+  margin-top: 2px;
+}
+.lp-warn {
+  color: #e8c06a;
+}
+.lp-actions {
+  display: flex;
+  gap: 5px;
+  margin: 7px 8px 2px;
+}
+.lp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 7px;
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  background: var(--bg-3);
+  color: var(--text);
+  font-size: var(--fs-xs);
+  white-space: nowrap;
+}
+.lp-btn:hover:not(:disabled) {
+  background: var(--bg-4);
+}
+.lp-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.lp-btn.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0b0f14;
+  font-weight: 600;
+}
+.lp-btn.primary:hover:not(:disabled) {
+  filter: brightness(1.08);
+  background: var(--accent);
+}
+.lp-hint {
+  margin: 4px 8px 2px;
+  font-size: 10px;
+  line-height: 1.4;
+}
+.lp-empty {
+  padding: 2px 8px 6px;
+}
+.lp-empty-title {
+  font-size: var(--fs-sm);
+  color: var(--text);
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+.lp-empty-hint {
+  font-size: 10.5px;
+  line-height: 1.45;
+  margin-bottom: 6px;
+}
+.lp-open-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.lp-recent-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 9px 0 3px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-dim);
+}
+.lp-recent-head span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.lp-link {
+  font-size: 10px;
+  color: var(--accent);
+  text-transform: none;
+  letter-spacing: 0;
+}
+.lp-link:hover {
+  text-decoration: underline;
+}
+.lp-recent {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.lp-recent-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 26px;
+  padding: 0 4px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: var(--fs-sm);
+}
+.lp-recent-row:hover {
+  background: var(--bg-4);
+}
+.lp-ri {
+  display: inline-flex;
+  color: var(--text-dim);
+  flex: none;
+}
+.lp-recent-name {
+  flex: none;
+  max-width: 110px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.lp-recent-path {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 10px;
+}
+.lp-recent-row .lp-x {
+  opacity: 0.55;
+}
+.lp-recent-row:hover .lp-x {
+  opacity: 1;
+}
+.lp-empty-line {
+  font-size: var(--fs-xs);
+  padding: 2px 0;
+}
+.lp-demo-title {
+  margin-top: 8px;
+}
+
+/* ----------------------------- Dashboard local panel ------------------------- */
+.lp-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.lp-panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.lp-panel-empty {
+  font-size: var(--fs-xs);
+  line-height: 1.45;
+  margin-bottom: 2px;
+}
+.lp-summary {
+  margin-bottom: 2px;
+}
+.lp-panel-row {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+.lp-ellipsis {
+  display: inline-block;
+  max-width: 190px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: bottom;
+}
+
+/* --------------------------------- Pro View ---------------------------------- */
+.kicadview-root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+.kicadview-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+.kicadview-canvas {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  background: #0a0d11;
+}
+.kicadview-host {
+  position: absolute;
+  inset: 0;
+}
+.kicadview-overlay {
+  position: absolute !important;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+  background: rgba(10, 13, 17, 0.72);
+}
+.kicadview-overlay .lp-open-row {
+  pointer-events: auto;
+}
+.kicadview-inline-error {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  z-index: 6;
+  max-width: 70%;
+  white-space: normal;
+}
+.kicadview-chip {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 22px;
+  padding: 0 7px;
+  border-radius: 5px;
+  background: rgba(18, 23, 29, 0.86);
+  border: 1px solid var(--border-strong);
+  font-size: 10.5px;
+  color: var(--text-dim);
+  pointer-events: none;
+  max-width: 70%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.kicadview-side {
+  width: 286px;
+  min-width: 286px;
+  border-left: 1px solid var(--border);
+  background: var(--bg-2);
+  overflow-y: auto;
+  padding-bottom: 12px;
+}
+.kicad-store-error {
+  margin: 4px 10px 6px;
+}
+.kicad-error-text {
+  max-width: 560px;
+  white-space: normal;
+  word-break: break-word;
+}
+.kv-model-list {
+  margin-top: 6px;
+  border-top: 1px solid var(--border);
+  padding-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: 190px;
+  overflow-y: auto;
+}
+.kv-model-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 18px;
+  font-size: 10px;
+  color: var(--text-dim);
+}
+.kv-model-ref {
+  color: var(--text);
+  flex: none;
+  min-width: 26px;
+}
+.kv-model-path {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.kv-note {
+  margin-top: 5px;
+  font-size: 10px;
+  line-height: 1.45;
+}
+.kv-diag-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-top: 4px;
+  max-height: 160px;
+  overflow-y: auto;
+}
+.kv-diag {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  font-size: 10px;
+  line-height: 1.4;
+  word-break: break-word;
+  color: var(--text-dim);
+}
+.kv-diag .lp-tag {
+  margin-top: 1px;
+}
+.kv-diag-warn {
+  color: #d8c08a;
+}
+.kv-diag-err {
+  color: #ff9d9d;
+}

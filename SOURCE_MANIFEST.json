@@ -1,0 +1,1115 @@
+{
+  "name": "OpenPCB-AI-0.3.0-rc.3-source",
+  "version": "0.3.0-rc.3",
+  "milestone": "DSH-OPENPCB-P1-007 (final public release; 0.3.0-rc.3 docs-fix rebuild)",
+  "kind": "Source Candidate — 0.3.0-rc.3 final public pre-release (Apache-2.0 own code; unsigned)",
+  "generatedAtUtc": "2026-12-17T14:13:42.031Z",
+  "author": "Lei Meng <evangel2022@163.com>",
+  "copyright": "Copyright (c) 2026 Lei Meng (Owner-declared rights)",
+  "license": "Apache-2.0 for project-owned code/docs/self-authored demo/screenshots of the demo (Owner declaration 2026-12-17); third-party components retain their own licenses (KiCad WebView 2.0.5 MPL-2.0 bundled; npm/Rust dependencies fetched from lockfiles at install time)",
+  "publicReleaseApproved": true,
+  "git": {
+    "branch": "main",
+    "origin": "https://github.com/evangel2022/OpenPCB-AI.git",
+    "tag": "v0.3.0-rc.3",
+    "releaseUrl": "https://github.com/evangel2022/OpenPCB-AI/releases/tag/v0.3.0-rc.3",
+    "note": "P1-007 final release; Owner declaration of rights and publish authorization 2026-12-17; commit hash is the commit tagged v0.3.0-rc.3"
+  },
+  "bundledThirdParty": [
+    "KiCad WebView 2.0.5 (MPL-2.0, unmodified, public/kicad-webview/**)",
+    "npm/Rust dependencies fetched from lockfiles at install time; license texts/SBOM included in compliance/"
+  ],
+  "excluded": [
+    "artifacts/** (all evidence, local GPL-3.0 KiCad demo fixtures, derived fixtures, KERO/inverter research data, third-party 3D models, local tools, heap/E2E evidence)",
+    "historical internal docs (P1_001/2/3, P1_004_KNOWN_LIMITATIONS, MVP, acceptance, legacy ASSETS_LICENSES/manifest)",
+    "internal engineering reports (ownership/resource/license/security/build-test/release-gate/final reports)",
+    "node_modules/**",
+    "dist/**",
+    "src-tauri/target/** and src-tauri/gen/**",
+    "internal historical scripts (scripts/p1_002/** except gen_bom_fixtures.py, scripts/p1_003/** except scale_gen.py)",
+    "local dotenv/keys/secrets"
+  ],
+  "fixtures": "Not included. Real KiCad demo fixtures are GPL-3.0 local-only; fetch via scripts/fetch-test-fixtures.mjs into artifacts/. See docs/TEST_FIXTURES.md.",
+  "publicDocs": [
+    "docs/LICENSING.md",
+    "docs/THIRD_PARTY_NOTICES.md",
+    "docs/DISTRIBUTION_POLICY.md",
+    "docs/P1_005_KNOWN_LIMITATIONS.md",
+    "docs/README_CONTENT_AUDIT.md",
+    "docs/PUBLICATION_EXCLUSION_AUDIT.md",
+    "docs/KICAD_MANIFEST_SPEC.md",
+    "docs/KICAD_PROJECT_IMPORT.md",
+    "docs/NETLIST_AND_COMPONENT_MAPPING.md",
+    "docs/BOM_EXPORT.md",
+    "docs/DRC_ERC_CAPABILITIES.md",
+    "docs/GERBER_EXPORT.md",
+    "docs/PROJECT_TRANSACTION_SAFETY.md",
+    "docs/GRAPHICS_STANDARD.md",
+    "docs/TEST_FIXTURES.md"
+  ],
+  "screenshots": [
+    "assets/screenshots/README.md",
+    "assets/screenshots/SHA256SUMS.txt",
+    "assets/screenshots/ai-assistant.png",
+    "assets/screenshots/dashboard.png",
+    "assets/screenshots/design-check.png",
+    "assets/screenshots/kicad-proview.png",
+    "assets/screenshots/pcb-3d-viewer.png",
+    "assets/screenshots/pcb-layout-editor.png",
+    "assets/screenshots/provenance.json",
+    "assets/screenshots/schematic-editor.png",
+    "assets/screenshots/workflow-bom.png"
+  ],
+  "contents": [
+    {
+      "path": ".gitignore",
+      "bytes": 868,
+      "sha256": "803d946b1a876e4ae0109795cd069830530834ba2406b6b56a0e23c5dbfbc59d"
+    },
+    {
+      "path": "assets/screenshots/ai-assistant.png",
+      "bytes": 508757,
+      "sha256": "d11837152cfccf78a77c73455e6198f8ba9a687bdfba8a69cf1cfc725c02340e"
+    },
+    {
+      "path": "assets/screenshots/dashboard.png",
+      "bytes": 221303,
+      "sha256": "877f6e44cac03336fbd0d1704d9fb39fcb003ccf1f3ccadaa2140101c12fcf86"
+    },
+    {
+      "path": "assets/screenshots/design-check.png",
+      "bytes": 226772,
+      "sha256": "e3265ea052f894fd7ef0d3fe1806f5ab70ee142ca5459f8eb5ef408ebb149c02"
+    },
+    {
+      "path": "assets/screenshots/kicad-proview.png",
+      "bytes": 241521,
+      "sha256": "9aec527322f5620117a733d62a181c1597ebde8ed073b0ee6c9fa9aa6f2f69f5"
+    },
+    {
+      "path": "assets/screenshots/pcb-3d-viewer.png",
+      "bytes": 295175,
+      "sha256": "e9e11b5a16cab9c6385133ee0db065ec2347f3876f3d99dd1b116786597ad30b"
+    },
+    {
+      "path": "assets/screenshots/pcb-layout-editor.png",
+      "bytes": 438041,
+      "sha256": "138c772f633561da0840a68bcf83a1c5a34cb3ee24bec501382cf1a399046fa3"
+    },
+    {
+      "path": "assets/screenshots/provenance.json",
+      "bytes": 27280,
+      "sha256": "77b88e88efe83156b0c9ea9b6fcded29555317728c9aa68257304babe889744c"
+    },
+    {
+      "path": "assets/screenshots/README.md",
+      "bytes": 25804,
+      "sha256": "a56b4f8189732b82f8d170b90be83a3c785acb87303faa823462236db682eb75"
+    },
+    {
+      "path": "assets/screenshots/schematic-editor.png",
+      "bytes": 208683,
+      "sha256": "38d26d613a23a8f804c6d79134c88f9860ead2f5cc881c741107f45971bc4b8d"
+    },
+    {
+      "path": "assets/screenshots/SHA256SUMS.txt",
+      "bytes": 824,
+      "sha256": "425a7e136f18029f9c9a17ca2232e1f770bb74ced12e29adce021d18335b4e51"
+    },
+    {
+      "path": "assets/screenshots/workflow-bom.png",
+      "bytes": 218185,
+      "sha256": "184dd5f88888cbcbc45b9df0677ad1fcdfed5645587172627249dc66814b7758"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 11171,
+      "sha256": "7fd62f4f2ed47c71eb7f41159da3b6b8ed09a58cdef7af9ab28253e327bad6f5"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "bytes": 5486,
+      "sha256": "3007ec3353f12763125324939772939e9986d74ff2d89de8240513abb17b2b8a"
+    },
+    {
+      "path": "compliance/COPYRIGHT",
+      "bytes": 3701,
+      "sha256": "1560a37f27da9ec6d269e2082a9d6aaaf253105e43f57b5cf552ce7217f71f8e"
+    },
+    {
+      "path": "compliance/DEPENDENCY_LICENSE_AUDIT.md",
+      "bytes": 46803,
+      "sha256": "55de34711acfbe8534e7045be997a2fc1016728074720d0948eb58dafbb52c51"
+    },
+    {
+      "path": "compliance/DISTRIBUTION_POLICY.md",
+      "bytes": 17084,
+      "sha256": "6e75ab93c2f2527d11b505f97c2eab04a8c338f3e0e1d7fd86663bd6e49a6a1b"
+    },
+    {
+      "path": "compliance/LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "compliance/LICENSE_AUDIT.md",
+      "bytes": 34750,
+      "sha256": "dc5d79f238d14e18aeee5dd6e60dbb0a14cfb854eed1365e43ad7f970136e351"
+    },
+    {
+      "path": "compliance/licenses/kicad-webview/LICENSE",
+      "bytes": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    {
+      "path": "compliance/licenses/kicad-webview/SOURCE_INFO.md",
+      "bytes": 3762,
+      "sha256": "8f97ee5b4f0b991062a5868cd8bbdf11c5e1d9ac6997bbefaefdeb3da4bb64cc"
+    },
+    {
+      "path": "compliance/licenses/kicad-webview/THIRD-PARTY-NOTICES.md",
+      "bytes": 2111,
+      "sha256": "81a2a534e7b4ed3b32aa0a32c674d321aaa516f22c56e1e18283b2c17c35f5ca"
+    },
+    {
+      "path": "compliance/licenses/kicad-webview/TRADEMARKS.md",
+      "bytes": 642,
+      "sha256": "d13122983ee2ef88d3bc5240dc51b711c12d783c3daf43ba66cfdbdb24969821"
+    },
+    {
+      "path": "compliance/licenses/THIRD_PARTY_LICENSES_RUST.txt",
+      "bytes": 599741,
+      "sha256": "161f58f42ed052c0888cfe43b9afef43e3de835ce72cec403540a6bab9cb81e9"
+    },
+    {
+      "path": "compliance/LICENSING.md",
+      "bytes": 19791,
+      "sha256": "a790a21a0e7f875dbaad70cf8312bc1062d48d2f73328501cfca4a9f83fe8bfd"
+    },
+    {
+      "path": "compliance/NOTICE",
+      "bytes": 1800,
+      "sha256": "34c851fb1a19b9ffc6f748ae5354139b75985c398eb66ec732f660c4762f1e27"
+    },
+    {
+      "path": "compliance/README.md",
+      "bytes": 1732,
+      "sha256": "e183761659f157594578d169d6a9dac53d4a9ff29f80e43ac5b832ec602edef7"
+    },
+    {
+      "path": "compliance/SBOM/OpenPCB-AI-0.3.0-rc.3-source.cdx.json",
+      "bytes": 1670548,
+      "sha256": "23191372de5efba10e843ec4b2d4d9c06d6b64064010decf2c4a10c3254fac14"
+    },
+    {
+      "path": "compliance/SBOM/OpenPCB-AI-0.3.0-rc.3.cdx.json",
+      "bytes": 1503020,
+      "sha256": "28361861981eb1285e67c378e17150cc3e03d3ede3fa7b0815f9d32fdb27e189"
+    },
+    {
+      "path": "compliance/SBOM/README.md",
+      "bytes": 12140,
+      "sha256": "103b837628e90c7321369947999594b781870229b2a2422f4e98a7149a71aa9e"
+    },
+    {
+      "path": "compliance/SBOM/SBOM-VALIDATION.json",
+      "bytes": 6788,
+      "sha256": "b6f8a1d1538fc9437c9a623e2a25b7ec432c95a2a30e19e2f7488b46059a4063"
+    },
+    {
+      "path": "compliance/SHA256SUMS.txt",
+      "bytes": 1746,
+      "sha256": "41711bb5b2464d4889efdf1c116a2ce15cdee67a0b8a86ee0692f4b616e91c84"
+    },
+    {
+      "path": "compliance/SPDX/OpenPCB-AI-0.3.0-rc.3.spdx.json",
+      "bytes": 896102,
+      "sha256": "87aa4617de793c85f09a4a2f3275d6ade8ca4a6f28a764d1ab2e92853b9b261d"
+    },
+    {
+      "path": "compliance/SPDX/README.md",
+      "bytes": 5131,
+      "sha256": "7a95e39f17f6526b14238821627d6bf12c5107467e394dc8560d74ad83278f66"
+    },
+    {
+      "path": "compliance/THIRD_PARTY_NOTICES.md",
+      "bytes": 44751,
+      "sha256": "a9ebca83cf6e89fd82468ab6b0a7893a38a4bf8741f0f24bd627543c4337a6da"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 8975,
+      "sha256": "fca1f353ee6d3f6103512cacd811b5459187497e25668a823d37e12d2e7613e7"
+    },
+    {
+      "path": "COPYRIGHT",
+      "bytes": 3701,
+      "sha256": "1560a37f27da9ec6d269e2082a9d6aaaf253105e43f57b5cf552ce7217f71f8e"
+    },
+    {
+      "path": "docs/BOM_EXPORT.md",
+      "bytes": 7255,
+      "sha256": "6c79a25a84ddfba9ecc473022ed60b6787da677c2c067a800779d23e3665fbd3"
+    },
+    {
+      "path": "docs/DISTRIBUTION_POLICY.md",
+      "bytes": 17084,
+      "sha256": "6e75ab93c2f2527d11b505f97c2eab04a8c338f3e0e1d7fd86663bd6e49a6a1b"
+    },
+    {
+      "path": "docs/DRC_ERC_CAPABILITIES.md",
+      "bytes": 9454,
+      "sha256": "fda49bba0723702a7fa946228145892d66acd330ae86afe7edd03024b7d62c47"
+    },
+    {
+      "path": "docs/GERBER_EXPORT.md",
+      "bytes": 13793,
+      "sha256": "dc286eb21df6f5ecd973d9d73b74f518b54ae7319bf26fffd889389bf822e55b"
+    },
+    {
+      "path": "docs/GRAPHICS_STANDARD.md",
+      "bytes": 11972,
+      "sha256": "e6e4c32369a73a7a870f197329f9258c8f5d5900a1753bc9b53d6d82cd91bfd3"
+    },
+    {
+      "path": "docs/KICAD_MANIFEST_SPEC.md",
+      "bytes": 9650,
+      "sha256": "4f3740e466bac962f8ed482030a46ca1f615ba094f98df3922211c36c6634157"
+    },
+    {
+      "path": "docs/KICAD_PROJECT_IMPORT.md",
+      "bytes": 12754,
+      "sha256": "5ea1c6dfdfd2e01aa3516275480c0560bd812235d0cdfdffd005aedc4f25d921"
+    },
+    {
+      "path": "docs/LICENSING.md",
+      "bytes": 19791,
+      "sha256": "a790a21a0e7f875dbaad70cf8312bc1062d48d2f73328501cfca4a9f83fe8bfd"
+    },
+    {
+      "path": "docs/NETLIST_AND_COMPONENT_MAPPING.md",
+      "bytes": 14107,
+      "sha256": "3db22ab2244a4e85b069c59a312728005ba9667220857b5132e77715fac28fb2"
+    },
+    {
+      "path": "docs/P1_005_KNOWN_LIMITATIONS.md",
+      "bytes": 24618,
+      "sha256": "332d50a610e16dbbe6b4c113c0d0db05c5af6ffae174001aeea6307f725e5922"
+    },
+    {
+      "path": "docs/PROJECT_TRANSACTION_SAFETY.md",
+      "bytes": 15569,
+      "sha256": "c3eaf36047506a18dd94b11ae210d944408696bbd12c55a692f9c7fc5f2bbcde"
+    },
+    {
+      "path": "docs/PUBLICATION_EXCLUSION_AUDIT.md",
+      "bytes": 31495,
+      "sha256": "935926cebc020d50901ba99b8410a92d255c6dd5d6d3d55b601c574c46985a13"
+    },
+    {
+      "path": "docs/README_CONTENT_AUDIT.md",
+      "bytes": 33164,
+      "sha256": "b3168dc466869ed8729adb8c7ff6ad9339b136b5f5afb8b9b9af9313d36afa33"
+    },
+    {
+      "path": "docs/TEST_FIXTURES.md",
+      "bytes": 11035,
+      "sha256": "bc72546f0317085eb663f15ce3a6b6b40590fe1ccabcae034712fc98446c0edc"
+    },
+    {
+      "path": "docs/THIRD_PARTY_NOTICES.md",
+      "bytes": 44751,
+      "sha256": "a9ebca83cf6e89fd82468ab6b0a7893a38a4bf8741f0f24bd627543c4337a6da"
+    },
+    {
+      "path": "eslint.config.js",
+      "bytes": 935,
+      "sha256": "106e98e30b967d832bf78a0fe57496c71091ad1f7961187b924b08bf250f6ad8"
+    },
+    {
+      "path": "index.html",
+      "bytes": 454,
+      "sha256": "0970e1d9483524ad7d6c22db1d3eb369c0f3a6c444183282b28e41f3c4ebc6ed"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 1800,
+      "sha256": "34c851fb1a19b9ffc6f748ae5354139b75985c398eb66ec732f660c4762f1e27"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 141910,
+      "sha256": "a787eb6f3dc08f62427ffdfce406023dd5806c29f506e0a1bfd5624aae83d0f7"
+    },
+    {
+      "path": "package.json",
+      "bytes": 2409,
+      "sha256": "c4503e5275909c99c23cd2263997063807ae83c73a70c1ff9e854aaed6e80ba6"
+    },
+    {
+      "path": "public/kicad-demo/OpenPCB-Demo.kicad_pcb",
+      "bytes": 41240,
+      "sha256": "1aa7daec34eb77f3699c679d0b4f1060086e8c7c2dc320526818bf7dc68c57a0"
+    },
+    {
+      "path": "public/kicad-demo/OpenPCB-Demo.kicad_sch",
+      "bytes": 15742,
+      "sha256": "9424b06231997ef3f143dd99db7b0700d4f36dc2da84c7c51b4be73f8f68ee9d"
+    },
+    {
+      "path": "public/kicad-demo/project.json",
+      "bytes": 242,
+      "sha256": "a896d6970fd73aa955f949a202d9cb458d4e7b048116978bbb81c2b15df1a6a8"
+    },
+    {
+      "path": "public/kicad-demo/README.md",
+      "bytes": 1087,
+      "sha256": "8be54240a5ac8416129d252d76b7b18b46aea8aa975f3c4711b2f84c00fd25f5"
+    },
+    {
+      "path": "public/kicad-webview/kicad-webview.min.js",
+      "bytes": 2095232,
+      "sha256": "212ac4e964674bb0ab7e2c4c2a5bec37e1588339b58babb3e2f33adfa42251e4"
+    },
+    {
+      "path": "public/kicad-webview/kivi-viewer.js",
+      "bytes": 2095068,
+      "sha256": "e1d93d92f0d1c5002a10d0f682009312168fcf86ed9e2025c13cbc21f8f67e17"
+    },
+    {
+      "path": "public/kicad-webview/LICENSE",
+      "bytes": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    {
+      "path": "public/kicad-webview/SOURCE_INFO.md",
+      "bytes": 3762,
+      "sha256": "8f97ee5b4f0b991062a5868cd8bbdf11c5e1d9ac6997bbefaefdeb3da4bb64cc"
+    },
+    {
+      "path": "public/kicad-webview/THIRD-PARTY-NOTICES.md",
+      "bytes": 2111,
+      "sha256": "81a2a534e7b4ed3b32aa0a32c674d321aaa516f22c56e1e18283b2c17c35f5ca"
+    },
+    {
+      "path": "public/kicad-webview/TRADEMARKS.md",
+      "bytes": 642,
+      "sha256": "d13122983ee2ef88d3bc5240dc51b711c12d783c3daf43ba66cfdbdb24969821"
+    },
+    {
+      "path": "public/openpcb.svg",
+      "bytes": 1138,
+      "sha256": "09ec15df1b9252741378711f982bf20a14a68c5af8b2c4030f623e202f34b889"
+    },
+    {
+      "path": "README.md",
+      "bytes": 31717,
+      "sha256": "335f6b07760bf0e44eda003c33043293ab29e339d2e9b1cc8c348146b02d8ba3"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "bytes": 29681,
+      "sha256": "319e967c59095a3079f01df9b414d10b3eba29c57ff0b58d17a985013fb2796e"
+    },
+    {
+      "path": "scripts/fetch-test-fixtures.mjs",
+      "bytes": 20368,
+      "sha256": "16a0ef3736e28077a60a3ebc1ca38ecbc4a39aeeabeed232117d11e66106bb54"
+    },
+    {
+      "path": "scripts/gen-icons.mjs",
+      "bytes": 5765,
+      "sha256": "fbf290c7824f9ed28cddf55727d12c68ef3081b5ee8da76bc5fbab6c092754de"
+    },
+    {
+      "path": "scripts/gen-kicad-demo.mjs",
+      "bytes": 27700,
+      "sha256": "c7cb74a20bdd1f2c95a6b8f7ef36483a14bb55c602674f86b1ea677627237a49"
+    },
+    {
+      "path": "scripts/gen-p1-fixtures.mjs",
+      "bytes": 7494,
+      "sha256": "54a1c0d8490cae5381c6c164dc7cd3b1ef9dabe2e899a2a63cf45e1686292004"
+    },
+    {
+      "path": "scripts/gen-store.mjs",
+      "bytes": 63362,
+      "sha256": "00fef43d234d2a084c85bbd0aa6d8f91053dfd7310766c5ef368e16c52cfc29e"
+    },
+    {
+      "path": "scripts/p1_002/gen_bom_fixtures.py",
+      "bytes": 20577,
+      "sha256": "bf88cc01eba6e34ccc9d7304613d32db62e001be3477246825f3399fd25e5603"
+    },
+    {
+      "path": "scripts/p1_003/scale_gen.py",
+      "bytes": 42642,
+      "sha256": "6924f78ec7937938302003ca98b2d249860ba322c3b09281ce5ebd23d1660a76"
+    },
+    {
+      "path": "scripts/p1_004/appdata.mjs",
+      "bytes": 5990,
+      "sha256": "4380957278ccc76f5877be4d2421209f53f907af1a641905e144ba686fe94d68"
+    },
+    {
+      "path": "scripts/p1_004/FIXTURES.md",
+      "bytes": 11035,
+      "sha256": "bc72546f0317085eb663f15ce3a6b6b40590fe1ccabcae034712fc98446c0edc"
+    },
+    {
+      "path": "scripts/p1_004-build-release.ps1",
+      "bytes": 1767,
+      "sha256": "aeb30574f7b3c06c512cbb5f91ba8b5eeb2946bc85e632732265ec66302e04f3"
+    },
+    {
+      "path": "scripts/p1_005-baseline.mjs",
+      "bytes": 6441,
+      "sha256": "4b7be3bef6949ed7bef27354a89505ccfda9416aefb97b2c3cb958157ab97aa4"
+    },
+    {
+      "path": "scripts/p1_005-build-rc.mjs",
+      "bytes": 16250,
+      "sha256": "45d5da7cd535d16bb7074a7f9aec0025480f034de5e44678f0cf635743230be9"
+    },
+    {
+      "path": "scripts/p1_005-clean-env.mjs",
+      "bytes": 70273,
+      "sha256": "19aea67b4771b5f136b1968a91176d2dd228c9812d76d04ac3df38d0a5467414"
+    },
+    {
+      "path": "scripts/p1_005-e2e.mjs",
+      "bytes": 123120,
+      "sha256": "5e7da5e7dc5062d77553ee0b3a05804d1de522bd1788f4cf7d68b4ad2cf01c1e"
+    },
+    {
+      "path": "scripts/p1_005-final-checksums.mjs",
+      "bytes": 3933,
+      "sha256": "3c04850384d804d213360bd5b8661316fae5cc389293ccfc8b00b702d62a7e8d"
+    },
+    {
+      "path": "scripts/p1_005-package-source.mjs",
+      "bytes": 13903,
+      "sha256": "7b73252387d83741709f077d0cd69e84c6ab0b5a1e2742e15d4490ae787434d6"
+    },
+    {
+      "path": "scripts/p1_005-smoke.mjs",
+      "bytes": 12006,
+      "sha256": "349d5e7accce0513c1ac4a8e0fb44038e81ddf16089d4cb452b18653447a5149"
+    },
+    {
+      "path": "scripts/p1_005-source-verify.mjs",
+      "bytes": 31925,
+      "sha256": "d1414e7e4381c8b25964918342fd57358508703f3a3303239e08d70587ea645a"
+    },
+    {
+      "path": "scripts/p1_005-verify.mjs",
+      "bytes": 91499,
+      "sha256": "ae842683031a4f55eaf74c2ca297efed77309cc9cd80da160edfcf1e3c7c007f"
+    },
+    {
+      "path": "scripts/screenshots.mjs",
+      "bytes": 21756,
+      "sha256": "077f7c5ad55e67c37614a3551e02d0ed35e12fff03376ea9c3927363e2b79e45"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 11499,
+      "sha256": "253ae70a5f17a4c628789eab44278638da106d2a894068ae216a39b494d3f1d9"
+    },
+    {
+      "path": "src/app/App.tsx",
+      "bytes": 5435,
+      "sha256": "1fbd5ccf5f78245a982c3331ee400a4dfa6aaddaa019f6bb9cefea431eed80d6"
+    },
+    {
+      "path": "src/app/BottomPanel.tsx",
+      "bytes": 10130,
+      "sha256": "008b6380219769851278ee2b3e412ab3a39435c91cddf657a03a025ce725c462"
+    },
+    {
+      "path": "src/app/Dialogs.tsx",
+      "bytes": 10531,
+      "sha256": "235b8757dabda74ab7f4f24527dfdc90b87910f51913ff8783e1a5d9051fbbd5"
+    },
+    {
+      "path": "src/app/DocHost.tsx",
+      "bytes": 2930,
+      "sha256": "48354bd455c5c9d8fde574a5791da1916c3e810ec5a66a65b7e72217578cc38b"
+    },
+    {
+      "path": "src/app/DocumentTabs.tsx",
+      "bytes": 2260,
+      "sha256": "5e1623290093900b2aead36867cde8e6abf3c135de7bb78d431f4add3d23ecfa"
+    },
+    {
+      "path": "src/app/Explorer.tsx",
+      "bytes": 6208,
+      "sha256": "dd189bb2e4f515e5efc59489ca82db1eae94016de3cc8a49d68bade0e0832797"
+    },
+    {
+      "path": "src/app/FileMenu.tsx",
+      "bytes": 5374,
+      "sha256": "5a02f07a17bce3d6ab403aa0b6895962dd82947fa39c10913c734eefdb536d8e"
+    },
+    {
+      "path": "src/app/FloatingAssistant.tsx",
+      "bytes": 15276,
+      "sha256": "963e558518da098d9cf80a2a2688e552bb000a1e9881cf38715d3f4df2f74230"
+    },
+    {
+      "path": "src/app/i18n.ts",
+      "bytes": 677,
+      "sha256": "7ac12b20caec10aa1c6eca9e9772ad7b62a41ca24414a8be9734a58b037a0021"
+    },
+    {
+      "path": "src/app/icons.tsx",
+      "bytes": 2664,
+      "sha256": "ae4014f0f1532e16b72c9e712f585e9a89a541eef2c80aac8681308f42901c63"
+    },
+    {
+      "path": "src/app/Inspector.tsx",
+      "bytes": 17623,
+      "sha256": "efe62f4024af5ba086716f7a2ccd048d8ffdb2cabaec954f48470cc1466a4206"
+    },
+    {
+      "path": "src/app/LocalProject.tsx",
+      "bytes": 17965,
+      "sha256": "b11562c95b140c97e670885d0c668dbc85fd04f55291953d2470703d280e0c7b"
+    },
+    {
+      "path": "src/app/StatusBar.tsx",
+      "bytes": 3247,
+      "sha256": "e8f74aef8402797404920eb27ab1557db8fa756a9ec695aa2ffe397e4732f70e"
+    },
+    {
+      "path": "src/app/Toasts.tsx",
+      "bytes": 1176,
+      "sha256": "c93bcf5e8ed2235024195927b1ba0fa7cc840d8e63672094a5e12f9f269d5eb6"
+    },
+    {
+      "path": "src/app/TopBar.tsx",
+      "bytes": 5502,
+      "sha256": "c13b3b613f0603af0eb7df25a5678b1aeb3846ad19dbb59914ef2ee6a51185f1"
+    },
+    {
+      "path": "src/app/ui.tsx",
+      "bytes": 5977,
+      "sha256": "789e8a064135f09b153d7a4c90a0ed10cf57b4997cf627dbb2528caca7be10be"
+    },
+    {
+      "path": "src/app/useGlobalShortcuts.ts",
+      "bytes": 6435,
+      "sha256": "521718e11170a1f989b3feed11b19cb2436218c3f7f26ea0482124087efeebb9"
+    },
+    {
+      "path": "src/app/WorkspaceBar.tsx",
+      "bytes": 2600,
+      "sha256": "ecea56fdfc29d7bcf9fb3a58565489872106f9f3fcdc518d07884d2b1f731e33"
+    },
+    {
+      "path": "src/core/data/mockBoard.ts",
+      "bytes": 20623,
+      "sha256": "c874e38949dea743ad609105019b5b8930f55f2d030fbf5d40660415565903f6"
+    },
+    {
+      "path": "src/core/data/mockLibrary.ts",
+      "bytes": 25290,
+      "sha256": "e907509ed2f9287b07a46d3561375b0ec6b77550a7898a7fbf3d3777664bd833"
+    },
+    {
+      "path": "src/core/data/mockProject.ts",
+      "bytes": 8650,
+      "sha256": "25e154ef79815d07dbb3ed648dbf7b24f49935e3484665fff138a1cbaa62b735"
+    },
+    {
+      "path": "src/core/data/mockRules.ts",
+      "bytes": 25821,
+      "sha256": "403fea04c3455472cc4208c958646f7a277b1424ade36142411d5e7eae024f90"
+    },
+    {
+      "path": "src/core/data/mockSchematic.ts",
+      "bytes": 13876,
+      "sha256": "a69391f33515f10b4d9c32826f8dfe52c1759864af98b57595007ffb9de6c423"
+    },
+    {
+      "path": "src/core/data/mockWorkflows.ts",
+      "bytes": 15479,
+      "sha256": "74094984db78f91ee0f409e70a093d837b7ca8a623b5023a6385f889c1facfb5"
+    },
+    {
+      "path": "src/core/data/symbolGeometry.ts",
+      "bytes": 9129,
+      "sha256": "b0c539afd77623527853ddaeda755aeeaa20f7513861431f1b5185d41c103238"
+    },
+    {
+      "path": "src/core/i18n/i18n.ts",
+      "bytes": 645,
+      "sha256": "cbbe8df274790d551606e19618a885e435e992d030b174bf14750c2b5e3f6c31"
+    },
+    {
+      "path": "src/core/i18n/translations.ts",
+      "bytes": 119994,
+      "sha256": "ef0f7680f1fb610475a83d01e772c4f6e2114bcabf6700dfacf3c0608d3407a1"
+    },
+    {
+      "path": "src/core/kicad/bridge.ts",
+      "bytes": 2851,
+      "sha256": "30a89fa5ce841cb7274b6ecfb8d32b76d9d330e50738fcf14f4efe043cc6bbcd"
+    },
+    {
+      "path": "src/core/kicad/manifest.ts",
+      "bytes": 26957,
+      "sha256": "81bae9d3a212bcf026f5cbbb16496648ab8b2f2cccf301fa05853ee58e607c3d"
+    },
+    {
+      "path": "src/core/kicad/projectStore.ts",
+      "bytes": 9149,
+      "sha256": "16c9b6e660c8f69a122b9c0b307e8e905eeb528a3e3a5d7f45b636494c317b27"
+    },
+    {
+      "path": "src/core/kicad/types.ts",
+      "bytes": 4794,
+      "sha256": "cbd5c54c767f3938217efcdca88fe71587a1e109f67b3cea9a99aec7825e466a"
+    },
+    {
+      "path": "src/core/model/entities.ts",
+      "bytes": 21000,
+      "sha256": "a609ea4a4963305b96de2a8bdce1f53a2252bebc3ca9003209255f822b6cc202"
+    },
+    {
+      "path": "src/core/model/geometry.ts",
+      "bytes": 788,
+      "sha256": "e4bcfd39176deb5b94928d9268bb7cdc35ac6288c9003513f663b3abd289840f"
+    },
+    {
+      "path": "src/core/model/ids.ts",
+      "bytes": 372,
+      "sha256": "208a01ae178a76e5158d39e96a6c769923046f80ceb356184f0c7cd93b9e2762"
+    },
+    {
+      "path": "src/core/model/index.ts",
+      "bytes": 118,
+      "sha256": "47f574b8678a269c50aec5929981174a1df21b5e3a67bc3723521f7356c2122a"
+    },
+    {
+      "path": "src/core/p1/analysis.ts",
+      "bytes": 10030,
+      "sha256": "1a28a707db809f99ca715c050a2118f0687ca4bfba359b69b4fe3dfca3e1c53f"
+    },
+    {
+      "path": "src/core/p1/bom.ts",
+      "bytes": 10847,
+      "sha256": "d4b1606c319d6c303a603c4766c5e26eacfb65bf41b1dda643b7f48fe5aa92a1"
+    },
+    {
+      "path": "src/core/p1/bridge.ts",
+      "bytes": 5862,
+      "sha256": "bccc76527bfaf52f966b337fa3174c9e5ca45940c65b4bcf0958f1822edeffe3"
+    },
+    {
+      "path": "src/core/p1/checks.ts",
+      "bytes": 22027,
+      "sha256": "f2c73ead89fa79a14101fbfaafae2d45b8e07cf1142f7b99b5b143fe4625d371"
+    },
+    {
+      "path": "src/core/p1/gerber.ts",
+      "bytes": 84966,
+      "sha256": "0dfce26bd3e319f7ea44b5cec80d682a22eb1c5a1ccbcbfe1aff56c4e95830eb"
+    },
+    {
+      "path": "src/core/p1/gerberVerify.ts",
+      "bytes": 26823,
+      "sha256": "e0c4b3b176c58dfd9cad93b6a9124e2eeb5c9baa6b9d163b25fecc1a347fd8c9"
+    },
+    {
+      "path": "src/core/p1/model.ts",
+      "bytes": 25735,
+      "sha256": "5176b607cd0288ecd7a9b485cdd966766f9f900767f6d7955f1f66d64a166408"
+    },
+    {
+      "path": "src/core/p1/netlist.ts",
+      "bytes": 31551,
+      "sha256": "cfe17fb16c426f564e32ee10d6c917c6f78d9cd8a99f3832f699e98331d77ed9"
+    },
+    {
+      "path": "src/core/p1/p1Store.ts",
+      "bytes": 23253,
+      "sha256": "b7fe923ddd95389b01533bc953fcfd4322acc696171eddfde1f04202052525bd"
+    },
+    {
+      "path": "src/core/p1/sexpr.ts",
+      "bytes": 5455,
+      "sha256": "bb36f945e13835571b7d862d6fee127b69b136e51920dcc0616791248a872f5f"
+    },
+    {
+      "path": "src/core/services/mockServices.ts",
+      "bytes": 24874,
+      "sha256": "5035f62795c07e36ce8003d40b77a2cfea77e7a7e64837cba77d2d63f9621d94"
+    },
+    {
+      "path": "src/core/services/storageBridge.ts",
+      "bytes": 4028,
+      "sha256": "d0265642f9fbe9ac862e1b585585bea86e7f777ca9ed9b5529e3b0b3a8c07b9a"
+    },
+    {
+      "path": "src/core/state/design.ts",
+      "bytes": 3550,
+      "sha256": "4b5645c8c1b4e4afd10c424bb6a27be7a3c0023f1959a7224fea57fdabe44246"
+    },
+    {
+      "path": "src/core/state/store.ts",
+      "bytes": 62783,
+      "sha256": "bd149abcd88f368b7edfd87279b5369c56cc1d1a5dfa267ad8f27b07c7b4b92e"
+    },
+    {
+      "path": "src/main.tsx",
+      "bytes": 900,
+      "sha256": "cc5bd2382436d847fcb6586d930eef0db8a348d387a6fbfe35e8fd494cf10e5f"
+    },
+    {
+      "path": "src/pages/AssistantPage.tsx",
+      "bytes": 25248,
+      "sha256": "58511517b1dfe8dd7cc9561f9333adc07a180fe6980208d30e7b486267b6b242"
+    },
+    {
+      "path": "src/pages/DashboardPage.tsx",
+      "bytes": 11773,
+      "sha256": "0d13d286bc3df14f53715d4629bb271621d4e7c41e219333bbd97cc256d91be4"
+    },
+    {
+      "path": "src/pages/DesignRulesPage.tsx",
+      "bytes": 13934,
+      "sha256": "1fb61b113c25baaa8c4594aa88c2d9886d14a70292f5d30bcdd2a1290e65d012"
+    },
+    {
+      "path": "src/pages/DrcPage.tsx",
+      "bytes": 15001,
+      "sha256": "4a1e0fc64129066a931739f24b441f0466680054c8309dc982fb990cfc89de47"
+    },
+    {
+      "path": "src/pages/EcoPage.tsx",
+      "bytes": 20403,
+      "sha256": "60ba0b21ef4e2bf8d3232711231ee30c71df9b6a374c7a303329decd292d6dda"
+    },
+    {
+      "path": "src/pages/HistoryPage.tsx",
+      "bytes": 4398,
+      "sha256": "afc8ace5ff5ac2f4aea1f46c5d75ecda291c2338ae8c3d1a1a92f010817ce19c"
+    },
+    {
+      "path": "src/pages/KiCadViewPage.tsx",
+      "bytes": 30363,
+      "sha256": "bc68397ae38238a3fc0a8c30acda275b36229e6c548fb58973aad78d921b6f67"
+    },
+    {
+      "path": "src/pages/LayerStackPage.tsx",
+      "bytes": 8928,
+      "sha256": "798ad9369f1e9440d8eb99fb5376a7ac4ffa2e423bdb302766b852a38f5dcb15"
+    },
+    {
+      "path": "src/pages/LibraryPage.tsx",
+      "bytes": 26380,
+      "sha256": "596f4fa15b8ab24a93944d6a4f73246376fd0e31f8ebad402c7030f652710dde"
+    },
+    {
+      "path": "src/pages/ManifestPage.tsx",
+      "bytes": 5679,
+      "sha256": "b261ce9f22dfcbd0465f8eff286e247d797f736958dbd625b9b3c1330f8aa1ff"
+    },
+    {
+      "path": "src/pages/NetClassesPage.tsx",
+      "bytes": 7850,
+      "sha256": "b636d99f0cfa3013a9149e2f83d058c9ef95390a14409cb3cbccf1417a49b9e5"
+    },
+    {
+      "path": "src/pages/pcb/pcbDraw.ts",
+      "bytes": 34393,
+      "sha256": "60c46588368a7d8470cf05ee038bb968bd5b12d1a6dc97fd583b56a80b06f459"
+    },
+    {
+      "path": "src/pages/PcbEditor.tsx",
+      "bytes": 49759,
+      "sha256": "8ae7b74b3799701d6bb2c0868d4eefe5ed6b11effdc5833664e13c379b9a8b87"
+    },
+    {
+      "path": "src/pages/ReportsPage.tsx",
+      "bytes": 12331,
+      "sha256": "1d8885686ef3a5fe156cb303126c3a3a9788579d47c5d515f1db7de8d81a0402"
+    },
+    {
+      "path": "src/pages/schematic/schematicDraw.ts",
+      "bytes": 25302,
+      "sha256": "8da7421bb32bae3cb37172b0d3f9d34b77d563815e081b0353fe12328951a0df"
+    },
+    {
+      "path": "src/pages/SchematicEditor.tsx",
+      "bytes": 28425,
+      "sha256": "529cca946a792dd1592ac6ca525f89a7aee6f1252442218f46375e76be5f96de"
+    },
+    {
+      "path": "src/pages/viewer3d/models.ts",
+      "bytes": 15630,
+      "sha256": "95d07455c50b858e55cdd0ae4e9e54215f19ca44f124ec1496e89cb5e6a6989e"
+    },
+    {
+      "path": "src/pages/Viewer3DPage.tsx",
+      "bytes": 34552,
+      "sha256": "f48d2af618decf10623b58c1a22209e2f7243ada6639ff390dffb4867f877325"
+    },
+    {
+      "path": "src/pages/WorkflowPage.tsx",
+      "bytes": 68995,
+      "sha256": "dbf6cc2ce68e8bf1e183fd4a877cdf2ef7eeff3ccbeec28add391f9c57d9230f"
+    },
+    {
+      "path": "src/styles/assistant.css",
+      "bytes": 11986,
+      "sha256": "c1b0799d23e3cd20e449eef92261c81e6cb23b61a57abff5df08b6d360c97946"
+    },
+    {
+      "path": "src/styles/base.css",
+      "bytes": 2508,
+      "sha256": "e20b012f6e501d8b0178642bffdfbc50d3d849d0f6493a4ce05c75465c204c95"
+    },
+    {
+      "path": "src/styles/canvas.css",
+      "bytes": 945,
+      "sha256": "0c4ad3f35e0e5a4b397cd72e88dabec0cfc4d0c16c6c1f7ef5a73326ab5db1c3"
+    },
+    {
+      "path": "src/styles/components.css",
+      "bytes": 19384,
+      "sha256": "775169492a24a7410c7bf2e10602dd10a608f61cafcd7ad674f48be5aa22166f"
+    },
+    {
+      "path": "src/styles/local-project.css",
+      "bytes": 10126,
+      "sha256": "e637c335946f10bcf6ad6f0bd7df94c06eeeac7e916f1861e47f608f1e5cf75c"
+    },
+    {
+      "path": "src/styles/p1-workflow.css",
+      "bytes": 21893,
+      "sha256": "0587be3d0b0d4257db8f4be0d784421f3d1989814481936a7509bae55c501c46"
+    },
+    {
+      "path": "src/styles/pages.css",
+      "bytes": 2658,
+      "sha256": "f7eb24c7ffaa86e31af4d22d596f807a22d4f207015d7ba0f0fa18d6944d4324"
+    },
+    {
+      "path": "src/styles/responsive.css",
+      "bytes": 2462,
+      "sha256": "1f2c57a5873f88a3bb1aa3b52b95a196952f270931df0faf7190221cac0edbcd"
+    },
+    {
+      "path": "src/styles/shell.css",
+      "bytes": 13529,
+      "sha256": "aa732fe07ed83bc239a7ede68bef29c76dc8332cc88a5260b3fb4f4272387c78"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "bytes": 1993,
+      "sha256": "c51dd43e73458e3629a644292dd1b5489e8b00b78a49646adc6cda91f82336c8"
+    },
+    {
+      "path": "src/styles/viewer3d.css",
+      "bytes": 433,
+      "sha256": "6f2886c08b00928c8272ce1536eb8e6a0624a6543122c85f06a42eee1df92ac1"
+    },
+    {
+      "path": "src/test/helpers.ts",
+      "bytes": 396,
+      "sha256": "958cb8f218bb906445fe3e42060fe130e9e7a12e5e94f5f546e6549fa87f17f2"
+    },
+    {
+      "path": "src/test/kicadImport.test.tsx",
+      "bytes": 17340,
+      "sha256": "253f8e21c3d12a5f361c2fcfd1c7e27151f6d6803b05cf121e14bb182f063c32"
+    },
+    {
+      "path": "src/test/kicadManifest.test.ts",
+      "bytes": 25198,
+      "sha256": "fd43e0a67756840af93ae8d18c0cef628c558e6575515d1f48ee36a3fecadcd9"
+    },
+    {
+      "path": "src/test/p1_002Dump.test.ts",
+      "bytes": 10668,
+      "sha256": "3c573c2289eb9c057c06b545a26c52552ef0c5d79cf60901e036d83ddf48746f"
+    },
+    {
+      "path": "src/test/p1_002GerberExport.test.ts",
+      "bytes": 25148,
+      "sha256": "249c79933ae7bafb2bb4f54bcc15ab8360e54779dbd6c89b04d47105f748a6c9"
+    },
+    {
+      "path": "src/test/p1_003Hardening.test.ts",
+      "bytes": 5328,
+      "sha256": "e7642843d08b3552b3cff40a8d6a1bc37ec846d885516955486dd4d335b4f2fe"
+    },
+    {
+      "path": "src/test/p1_003ScaleBench.test.ts",
+      "bytes": 27941,
+      "sha256": "ee791beb18580742ce4ffc7bf55b7c889469c1265f6c7d092fb98268b9c07bd8"
+    },
+    {
+      "path": "src/test/p1Analysis.test.ts",
+      "bytes": 16405,
+      "sha256": "ce33d724412a0f6b502fd1fef76486ba0208e6c331c862c910ab08aac0a83982"
+    },
+    {
+      "path": "src/test/p1Bom.test.ts",
+      "bytes": 12894,
+      "sha256": "514b54054b8e24ee0edebfccd659b4f3a8b5574bdacfcb331f6a292e2680a702"
+    },
+    {
+      "path": "src/test/p1Checks.test.ts",
+      "bytes": 9514,
+      "sha256": "6fc06531eb9e924312a2de09dacc36d15157737130b5b6e9de94279d034f6b65"
+    },
+    {
+      "path": "src/test/p1Fixtures.ts",
+      "bytes": 3742,
+      "sha256": "27e8f3a282bd7055679d5a8214545e398df8955f36c63d88c6f44cacc391dd9d"
+    },
+    {
+      "path": "src/test/p1Gerber.test.ts",
+      "bytes": 78162,
+      "sha256": "0dcf285fd007ab60c199761dea2d80785b98bcc66b52053eee992aab237ce60e"
+    },
+    {
+      "path": "src/test/p1Isolation.test.ts",
+      "bytes": 5363,
+      "sha256": "7ed9ada9871a704183d663655ecb517ba07809738e7a38989e0cc1964c63202e"
+    },
+    {
+      "path": "src/test/setup.ts",
+      "bytes": 1708,
+      "sha256": "f4922aa7f0fd2eb03e01dd09be01d6bf3c7ce26eba92f55758c80ee0920805f1"
+    },
+    {
+      "path": "src/test/storageBridge.test.ts",
+      "bytes": 3560,
+      "sha256": "8f9b2cd1e3ab5b71d311d77dc63a5ccddb433f33b769e1c36f2e51a5c30ec12f"
+    },
+    {
+      "path": "src/test/store.test.ts",
+      "bytes": 15781,
+      "sha256": "506a24a5c958dc5b4dfc6d4e82d03f8d100afab04e58b71376c5a53c8a173e13"
+    },
+    {
+      "path": "src/test/ui.test.tsx",
+      "bytes": 30376,
+      "sha256": "8bd5bd80fb3cb4878b7285892d1edd6563eaed10d6009843a20313bd3efd28c2"
+    },
+    {
+      "path": "src-tauri/build.rs",
+      "bytes": 78,
+      "sha256": "13df41f887bc0d01636f0e64de9df28ed4d30514e213250864079d2e024638ab"
+    },
+    {
+      "path": "src-tauri/capabilities/default.json",
+      "bytes": 209,
+      "sha256": "4a477f8681ec05b94e7bb391c004be77e47e0e8ef1d4ddb0ebed6ec2c49e593b"
+    },
+    {
+      "path": "src-tauri/Cargo.lock",
+      "bytes": 98341,
+      "sha256": "d7e9f43bcc4c3f3299d197bc78621b3eaa25b7190d03ad947fd84a4358a4aea6"
+    },
+    {
+      "path": "src-tauri/Cargo.toml",
+      "bytes": 680,
+      "sha256": "d3cef5a4463bf8cdd866055c8df85f6d464427f88acf4e49a51177d964aa8100"
+    },
+    {
+      "path": "src-tauri/icons/128x128.png",
+      "bytes": 2778,
+      "sha256": "2591f3a3bfb1d115d006b57877a9ff554ceb8d21dc05c919631e7ba2c41ceea7"
+    },
+    {
+      "path": "src-tauri/icons/32x32.png",
+      "bytes": 1111,
+      "sha256": "9a8d46ae7573f857bc67ae3d71a180c9ad002ad6e027c761e70b60e3ae66f718"
+    },
+    {
+      "path": "src-tauri/icons/icon.ico",
+      "bytes": 7039,
+      "sha256": "16b688e75d01b31281acd36cb458a3d587052f250370773b31aee55d4f41ac32"
+    },
+    {
+      "path": "src-tauri/icons/icon.png",
+      "bytes": 5890,
+      "sha256": "532f592dfc5c2a0f9f0bfe3d15a6e33336b4f77d88ceb85a9ee99fe139de4052"
+    },
+    {
+      "path": "src-tauri/icons/openpcb.svg",
+      "bytes": 1138,
+      "sha256": "09ec15df1b9252741378711f982bf20a14a68c5af8b2c4030f623e202f34b889"
+    },
+    {
+      "path": "src-tauri/src/kicad.rs",
+      "bytes": 51382,
+      "sha256": "5eb2019de48b2aef1fcf24597e979d5ea9a0f1fcf9bb91d07c9487d361b659ad"
+    },
+    {
+      "path": "src-tauri/src/lib.rs",
+      "bytes": 7844,
+      "sha256": "1530075678c3d0ac5c69b2f793e74562552df6509f28aec3a5a3a9ec58272fd3"
+    },
+    {
+      "path": "src-tauri/src/main.rs",
+      "bytes": 224,
+      "sha256": "6eb414b6f083bd23571d2632469ffdf3ce7d4f897baed3d41185ddeb5e7fec82"
+    },
+    {
+      "path": "src-tauri/src/p1_export.rs",
+      "bytes": 41651,
+      "sha256": "e58ccb17ac60c1efd80b5618e2d5f8eb8a0cda511745c72440e0dd448eddee97"
+    },
+    {
+      "path": "src-tauri/src/p1_tx.rs",
+      "bytes": 300171,
+      "sha256": "a616a62b6aeb04ff4ff631f839f93efe70f980984d3abac9b9df2d8e77f23775"
+    },
+    {
+      "path": "src-tauri/tauri.conf.json",
+      "bytes": 1797,
+      "sha256": "698e704864fa5958cd038a996ba3245fbb2496209d5a015cf4be806bc442cbdc"
+    },
+    {
+      "path": "SUPPORT.md",
+      "bytes": 6096,
+      "sha256": "bc6ea4a1aa5f5ce8cf5921cb526e8587bc47c98b424247250904ed54320ead99"
+    },
+    {
+      "path": "tsconfig.app.json",
+      "bytes": 779,
+      "sha256": "ff3acbcec6bbcca5f3366162b0c35fb814b1be3da120f210b30a507b54784aeb"
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 119,
+      "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808"
+    },
+    {
+      "path": "tsconfig.node.json",
+      "bytes": 568,
+      "sha256": "69a001210eab86180d337cbfed0c4e87c93897f19c4faaef17c3858944dfec13"
+    },
+    {
+      "path": "vite.config.ts",
+      "bytes": 882,
+      "sha256": "74c4a1a45a7c1dba97ddd4637cbbc017b7a17305f941cd4cfa5cc1f18df1805a"
+    }
+  ],
+  "contentsCount": 211,
+  "checksumFiles": [
+    "SOURCE_MANIFEST.json",
+    "SOURCE_SHA256SUMS.txt"
+  ]
+}

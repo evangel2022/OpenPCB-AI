@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "OpenPCB AI",
+  "version": "0.3.0-rc.3",
+  "identifier": "com.openpcb.ai",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "OpenPCB AI — Professional EDA Workspace",
+        "width": 1600,
+        "height": 960,
+        "minWidth": 1280,
+        "minHeight": 720,
+        "resizable": true,
+        "center": true,
+        "decorations": true,
+        "backgroundColor": "#12161b",
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: http://127.0.0.1:*; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost http://127.0.0.1:* blob:; worker-src 'self' blob:; child-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+    }
+  },
+  "bundle": {
+    "active": false,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/icon.ico"
+    ],
+    "category": "DeveloperTool",
+    "shortDescription": "OpenPCB AI - open-source (Apache-2.0) AI-assisted EDA workflow MVP (preview-level)",
+    "longDescription": "OpenPCB AI open-source release candidate (Apache-2.0 project code): local KiCad project import, OpenPCB-parsed data/net association, BOM, OpenPCB Static Checks (not KiCad official DRC/ERC), OpenPCB Preview Gerber/Excellon (not manufacturing-approved) and safe working-copy transactions. Preview-level; not a KiCad replacement; public release pending Owner approval."
+  }
+}
